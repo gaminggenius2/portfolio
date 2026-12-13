@@ -19,10 +19,11 @@
     </button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#competitions">CTF &amp; Competitions</a></li>
       <li><a href="#contact" class="nav-cta">Contact</a></li>
+      <li><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle colour theme">◐</button></li>
     </ul>
   </nav>
 </header>
@@ -33,8 +34,8 @@
     <div class="container hero-grid">
       <div class="hero-text">
         <p class="eyebrow">Diploma in Information Technology · Singapore Polytechnic</p>
-        <h1>Tng Jingjie</h1>
-        <p class="hero-role">Full-Stack Developer &amp; Cloud Security Enthusiast</p>
+        <h1>I build useful systems<br/><em>and make them resilient.</em></h1>
+        <p class="hero-role">Tng Jingjie — Diploma in IT, Singapore Polytechnic</p>
         <p class="hero-bio">
           Year 2 IT student specialising in Cloud Computing and Cybersecurity, with hands-on
           experience across the full delivery pipeline — backend APIs, databases, AWS infrastructure,
@@ -43,25 +44,32 @@
         </p>
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="assets/Tng_Jingjie_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+          <a href="#contact" class="btn btn-ghost">Let’s talk <span aria-hidden="true">↗</span></a>
         </div>
         <ul class="hero-links">
           <li><a href="https://github.com/gaminggenius2" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/tng-jingjie" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="mailto:tngjingjie2008@gmail.com">Email</a></li>
+          <li><a href="#contact">Email</a></li>
         </ul>
       </div>
       <div class="hero-visual">
         <div class="avatar-ring">
           <img src="assets/img/Formal Studio Portrait.png" alt="Portrait of Tng Jingjie" />
         </div>
+        <div class="hero-note"><span class="status-dot"></span> Open to IT internships · Singapore</div>
       </div>
+    </div>
+    <div class="container proof-strip" aria-label="Portfolio highlights">
+      <div><strong>04</strong><span>CTF competitions</span></div>
+      <div><strong>80%</strong><span>CI coverage gate</span></div>
+      <div><strong>2 AZs</strong><span>Cloud architecture</span></div>
+      <div><strong>∞</strong><span>Curiosity to learn</span></div>
     </div>
   </section>
 
   <section id="about" class="section">
     <div class="container">
-      <h2 class="section-title"><span>01.</span> About</h2>
+      <p class="section-kicker">A little context</p><h2 class="section-title"><span>01.</span> About</h2>
       <div class="about-grid">
         <p>
           I'm a Year 2 Diploma in Information Technology student at Singapore Polytechnic,
@@ -93,7 +101,7 @@
 
   <section id="skills" class="section section-alt">
     <div class="container">
-      <h2 class="section-title"><span>02.</span> Skills</h2>
+      <p class="section-kicker">My working toolkit</p><h2 class="section-title"><span>02.</span> Skills</h2>
       <div class="skills-grid">
         <div class="skill-card">
           <h3>Languages</h3>
@@ -137,10 +145,11 @@
 
   <section id="projects" class="section">
     <div class="container">
-      <h2 class="section-title"><span>03.</span> Projects</h2>
+      <p class="section-kicker">Selected work</p><h2 class="section-title"><span>03.</span> Projects</h2>
+      <p class="section-intro">A mix of product thinking, dependable delivery and security fundamentals. Each project taught me something I can carry into the next one.</p>
 
       <article class="project-card featured">
-        <div class="project-body">
+        <div class="project-signal signal-blue"><span>01</span><span>DELIVERY</span></div><div class="project-body">
           <p class="project-kicker">Academic team project · CI/CD pipeline</p>
           <h3>Invotem — Asset Registration System</h3>
           <p>
@@ -167,7 +176,7 @@
       </article>
 
       <article class="project-card">
-        <div class="project-body">
+        <div class="project-signal signal-purple"><span>02</span><span>PRODUCT</span></div><div class="project-body">
           <p class="project-kicker">Full-stack web application</p>
           <h3>Cosmic Explorers</h3>
           <p>
@@ -186,7 +195,7 @@
       </article>
 
       <article class="project-card">
-        <div class="project-body">
+        <div class="project-signal signal-orange"><span>03</span><span>INFRA</span></div><div class="project-body">
           <p class="project-kicker">Capstone · AWS infrastructure</p>
           <h3>High Availability Cloud Infrastructure</h3>
           <p>
@@ -209,7 +218,7 @@
       </article>
 
       <article class="project-card">
-        <div class="project-body">
+        <div class="project-signal signal-green"><span>04</span><span>SECURITY</span></div><div class="project-body">
           <p class="project-kicker">Security research</p>
           <h3>Ethical Hacking &amp; Vulnerability Assessment</h3>
           <p>
@@ -224,12 +233,38 @@
         </div>
       </article>
 
+      <article class="project-card">
+        <div class="project-signal signal-pink"><span>05</span><span>ARCHITECTURE</span></div><div class="project-body">
+          <p class="project-kicker">ST0506 · Software Engineering Practice</p>
+          <h3>Food Delivery Management System</h3>
+          <p>
+            Designed the architecture for a food delivery platform with separate customer,
+            restaurant staff, delivery rider and admin experiences. The design focused on the
+            parts that become difficult at scale: order status updates, rider assignment,
+            payment, issue management and role-based access.
+          </p>
+          <p>
+            We chose an event-driven architecture so services could react to events such as
+            <em>OrderPlaced</em>, <em>PaymentConfirmed</em> and <em>DeliveryStatusChanged</em>
+            without tightly coupling every workflow. The report also defines non-functional
+            targets including 99.9% availability, 10,000 concurrent orders and updates reflected
+            within three seconds.
+          </p>
+          <ul class="tag-list inline">
+            <li>Event-driven architecture</li><li>API Gateway</li><li>RBAC</li><li>Microservices</li><li>System design</li>
+          </ul>
+          <div class="project-links">
+            <a href="assets/docs/ST0506_Team5_CA2_Report.pdf" target="_blank" rel="noopener">Read the design report →</a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <section id="competitions" class="section section-alt">
     <div class="container">
-      <h2 class="section-title"><span>04.</span> CTF &amp; Competitions</h2>
+      <p class="section-kicker">Beyond the classroom</p><h2 class="section-title"><span>04.</span> CTF &amp; Competitions</h2>
       <ul class="timeline">
         <li>
           <div class="timeline-date">Jun 2026</div>
@@ -266,18 +301,20 @@
   <section id="contact" class="section contact-section">
     <div class="container contact-grid">
       <div>
-        <h2 class="section-title"><span>05.</span> Contact</h2>
+        <p class="section-kicker">Have a problem worth solving?</p><h2 class="section-title"><span>05.</span> Let’s connect</h2>
         <p>Open to IT internship opportunities — happy to talk full-stack development, cloud infrastructure or anything cybersecurity related.</p>
       </div>
       <div class="contact-list">
-        <a href="mailto:tngjingjie2008@gmail.com" class="contact-item">
+        <div class="contact-item copy-item">
           <span class="contact-label">Email</span>
-          <span>tngjingjie2008@gmail.com</span>
-        </a>
-        <a href="tel:+6588133554" class="contact-item">
+          <span class="copy-value">tngjingjie2008@gmail.com</span>
+          <button class="copy-button" type="button" data-copy="tngjingjie2008@gmail.com">Copy</button>
+        </div>
+        <div class="contact-item copy-item">
           <span class="contact-label">Phone</span>
-          <span>+65 8813 3554</span>
-        </a>
+          <span class="copy-value">+65 8813 3554</span>
+          <button class="copy-button" type="button" data-copy="+65 8813 3554">Copy</button>
+        </div>
         <a href="https://www.linkedin.com/in/tng-jingjie" target="_blank" rel="noopener" class="contact-item">
           <span class="contact-label">LinkedIn</span>
           <span>linkedin.com/in/tng-jingjie</span>
