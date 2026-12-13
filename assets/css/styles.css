@@ -194,18 +194,18 @@ code {
   width: 220px;
   height: 220px;
   border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
   background: linear-gradient(135deg, var(--accent), #0ea5e9);
+  border: 6px solid var(--surface);
   box-shadow: var(--shadow);
 }
 
-.avatar-ring span {
-  font-size: 3.2rem;
-  font-weight: 800;
-  color: #fff;
-  letter-spacing: 0.05em;
+.avatar-ring img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 23%;
 }
 
 /* ---------- Sections ---------- */
