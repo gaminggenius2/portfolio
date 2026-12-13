@@ -1,0 +1,44 @@
+name: CI
+
+# Runs on every push and pull request. This is the quality gate: nothing
+# merges to main unless it passes here (enforce via a branch protection rule
+# requiring this workflow as a required status check).
+on:
+  push:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Lint & validate static site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install validators
+        run: npm install --no-save htmlhint stylelint stylelint-config-standard
+
+      - name: Lint HTML
+        run: npx htmlhint "**/*.html" --config .htmlhintrc
+
+      - name: Lint CSS
+        run: npx stylelint "assets/css/**/*.css"
+
+      - name: Check for broken links (internal + external)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >
+            --no-progress
+            --exclude-mail
+            index.html assets/**/*.html
+          fail: true
